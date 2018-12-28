@@ -1,6 +1,11 @@
 # Introdução
 
-As vezes precisamos fazer algumas validações em nossas regras de negócio, com o aumento da complexidade dessas validação nosso código pode acabar ficando uma verdadeira bagunça. para mitigar esse problema existem algumas abordagens para evitar esse problema.  
+As vezes precisamos fazer algumas validações em nossas regras de negócios, como:
+* sexo permitido
+* idade permitida
+* preço mínimo
+
+Com o aumento da complexidade dessas validação nosso código pode acabar ficando uma verdadeira bagunça. para mitigar esse problema existem algumas abordagens vamos ver abaixo.  
 
 # Regras encadeadas
 
@@ -110,7 +115,9 @@ private Predicate<Integer> eMaiorQueMil = i -> i >= 1000;
 ```
 
 * Aplicar a regra
+
 Para aplicar as regras criadas no passo anterior basta executar o seguinte código
+
 ```java
 eMaiorQueMil.test(900); // retorna false
 eMaiorQueMil.test(1900); // retorna true
