@@ -93,6 +93,8 @@ public class Main {
 Com o código acima finalizando o exemplo de como encadear regras usando java7, com separação de responsabilidades.
 
 ## Com Java8
+Código está na pasta: 
+> br.com.cassunde.rule.good
 
 Agora vamos ver como poderíamos fazer isso usando as novas funcionalidades do java8.
 
