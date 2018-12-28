@@ -1,3 +1,7 @@
+# Introdução
+
+As vezes precisamos fazer algumas validações em nossas regras de negócio, com o aumento da complexidade dessas validação nosso código pode acabar ficando uma verdadeira bagunça. para mitigar esse problema existem algumas abordagens para evitar esse problema.  
+
 # Regras encadeadas
 
 Vamos ver como faríamos uma sequencia de regras encadeadas normalmente com java7 e vamos ver como podemos fazer usando java8 e suas novas funcionalidades.
