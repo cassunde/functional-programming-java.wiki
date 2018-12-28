@@ -1,1 +1,3 @@
-[Regras](Regras-(pt-Br))
+* Rules
+  * [pt-br](Regras-(pt-Br))
+  * [en-US]()
